@@ -4,6 +4,7 @@ a [Sails](http://sailsjs.org) application
 
 ## Install
 
+- Use Node.js **26.13.1** (`nvm install && nvm use`).
 - You will need access to the .env file usually kept in keybase but if not ask someone from Kainos
 - Install dependencies with `npm install`
 - Then run `npm start`
